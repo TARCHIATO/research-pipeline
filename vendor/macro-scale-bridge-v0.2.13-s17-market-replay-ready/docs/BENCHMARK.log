@@ -1,0 +1,11 @@
+FilteredMartingaleEngine 0.2.13-market-replay-ready
+ticks: 1000000
+per-call mean ns: 119.93
+per-call median ns: 125.00
+per-call p99 ns: 167.00
+per-call p99.9 ns: 875.00
+batch engine-only ns/tick: 103.97
+SPSC push+pop ns/tick: 9.92
+two-thread SPSC pipeline ns/tick: 126.17
+pipeline queue retries: 538604
+checksum: 345784901.12

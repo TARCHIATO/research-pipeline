@@ -1,0 +1,16 @@
+rk4-32-update  min=388.67    p50=501.95    p99=1024.08   p99.9=1056.64 ns/call
+exact-32-update min=99.61     p50=104.17    p99=108.72    p99.9=214.84 ns/call
+rk4-32-query   min=1.30      p50=1.31      p99=1.95      p99.9=1.95 ns/call
+exact-32-query min=1.30      p50=1.31      p99=1.95      p99.9=1.95 ns/call
+rk4-64-update  min=831.39    p50=833.98    p99=884.77    p99.9=1116.53 ns/call
+exact-64-update min=223.95    p50=225.27    p99=236.33    p99.9=500.00 ns/call
+rk4-64-counted min=832.03    p50=834.62    p99=914.72    p99.9=1151.05 ns/call
+rk4-64-query   min=0.66      p50=1.31      p99=1.95      p99.9=3.27 ns/call
+exact-64-query min=1.30      p50=1.31      p99=1.95      p99.9=3.91 ns/call
+rk4-64-eval    min=1.30      p50=1.95      p99=1.95      p99.9=3.91 ns/call
+exact-64-eval  min=1.30      p50=1.95      p99=1.95      p99.9=2.61 ns/call
+rk4-128-update min=1793.62   p50=1796.88   p99=2108.08   p99.9=2372.39 ns/call
+exact-128-update min=560.55    p50=563.80    p99=670.58    p99.9=964.19 ns/call
+rk4-128-query  min=0.66      p50=1.31      p99=1.95      p99.9=3.25 ns/call
+exact-128-query min=0.66      p50=1.95      p99=3.25      p99.9=4.56 ns/call
+checksum=32794716452.30

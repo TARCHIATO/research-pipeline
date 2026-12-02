@@ -1,0 +1,81 @@
+{
+  "name": "pipeline-native-lto",
+  "repo": "research-pipeline",
+  "flags": [
+    "-DRP_LTO=ON",
+    "-DRP_NATIVE=ON"
+  ],
+  "targets": [
+    "odd_native_tests",
+    "odd_forecast_tests",
+    "native_calibration_tests",
+    "decision_explanation_tests",
+    "cost_policy_tests",
+    "forecast_native_tests",
+    "pipeline_benchmark"
+  ],
+  "regex": "^rp_(odd_native_.*|odd_forecast_.*|native_calibration_.*|decision_explanation_.*|cost_policy_.*|forecast_native_(contract|codec|features|flow|causality))$",
+  "repeat": null,
+  "post": [
+    "pipeline_benchmark"
+  ],
+  "build_type": "Release",
+  "expected_config_failure": false,
+  "steps": [
+    {
+      "step": "configure",
+      "command": [
+        "cmake",
+        "-S",
+        "/local/local_host/admission/research-pipeline",
+        "-B",
+        "/local/local_host/admission/research-pipeline/build-pipeline-native-lto",
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DCMAKE_CXX_COMPILER=/usr/bin/clang++",
+        "-DRP_LTO=ON",
+        "-DRP_NATIVE=ON"
+      ],
+      "exit_code": 0,
+      "seconds": 3.994809083000007
+    },
+    {
+      "step": "build",
+      "command": [
+        "cmake",
+        "--build",
+        "/local/local_host/admission/research-pipeline/build-pipeline-native-lto",
+        "--parallel",
+        "2",
+        "--target",
+        "odd_native_tests",
+        "odd_forecast_tests",
+        "native_calibration_tests",
+        "decision_explanation_tests",
+        "cost_policy_tests",
+        "forecast_native_tests",
+        "pipeline_benchmark"
+      ],
+      "exit_code": 0,
+      "seconds": 92.84228191699998
+    },
+    {
+      "step": "tests",
+      "command": [
+        "/bin/sh",
+        "-c",
+        "ulimit -s 32768; exec ctest --test-dir /local/local_host/admission/research-pipeline/build-pipeline-native-lto --output-on-failure --timeout 120 -j 1 --output-junit /local/local_host/admission/.validation/final-review/pipeline-native-lto.xml -R '^rp_(odd_native_.*|odd_forecast_.*|native_calibration_.*|decision_explanation_.*|cost_policy_.*|forecast_native_(contract|codec|features|flow|causality))$'"
+      ],
+      "exit_code": 0,
+      "seconds": 1.0311924169999998
+    },
+    {
+      "step": "benchmark",
+      "command": [
+        "/local/local_host/admission/research-pipeline/build-pipeline-native-lto/pipeline_benchmark"
+      ],
+      "exit_code": 0,
+      "seconds": 0.23013291699999172
+    }
+  ],
+  "status": "passed"
+}

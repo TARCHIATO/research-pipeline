@@ -1,0 +1,15 @@
+{
+  "replaced_legacy_documents": [
+    "CHANGELOG.md",
+    "README.md",
+    "docs/performance.md",
+    "docs/release_notes_1.0.0.md",
+    "docs/numerical_methods.md",
+    "docs/validation_report.md"
+  ],
+  "replacement": [
+    "README.md",
+    "docs/TECHNICAL_NOTES.md"
+  ],
+  "policy": "English scientific documentation rewritten for the standalone presentation; no claim of verbatim translation."
+}

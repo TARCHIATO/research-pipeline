@@ -1,0 +1,5 @@
+@PACKAGE_INIT@
+
+include("${CMAKE_CURRENT_LIST_DIR}/kinetic_hjbTargets.cmake")
+check_required_components(kinetic_hjb)
+

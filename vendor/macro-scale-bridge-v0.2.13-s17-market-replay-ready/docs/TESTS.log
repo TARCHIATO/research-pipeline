@@ -1,0 +1,35 @@
+Test project /local/local_host/admission/macro-scale-bridge/build
+      Start 12: phase5_history_wraparound_smoke
+      Start 15: phase7_market_replay_smoke
+ 1/15 Test #15: phase7_market_replay_smoke ...........   Passed    0.90 sec
+      Start  6: phase3_horizon_bank_parity_smoke
+ 2/15 Test  #6: phase3_horizon_bank_parity_smoke .....   Passed    0.79 sec
+      Start  4: phase4_input_boundary_smoke
+ 3/15 Test  #4: phase4_input_boundary_smoke ..........   Passed    0.17 sec
+      Start  5: phase3_engine_parity_smoke
+ 4/15 Test #12: phase5_history_wraparound_smoke ......   Passed    1.87 sec
+      Start 11: phase5_pipeline_smoke
+ 5/15 Test  #5: phase3_engine_parity_smoke ...........   Passed    0.18 sec
+      Start 13: phase5_hot_path_allocation_smoke
+ 6/15 Test #11: phase5_pipeline_smoke ................   Passed    0.30 sec
+      Start  2: phase2_reference_statistics_smoke
+ 7/15 Test #13: phase5_hot_path_allocation_smoke .....   Passed    0.31 sec
+      Start  7: phase4_engine_behavior_smoke
+ 8/15 Test  #2: phase2_reference_statistics_smoke ....   Passed    0.27 sec
+      Start  3: phase2_reference_engine_smoke
+ 9/15 Test  #7: phase4_engine_behavior_smoke .........   Passed    0.25 sec
+      Start 14: phase2_robust_approximation_report
+10/15 Test  #3: phase2_reference_engine_smoke ........   Passed    0.27 sec
+      Start  8: phase4_config_validation_smoke
+11/15 Test #14: phase2_robust_approximation_report ...   Passed    0.23 sec
+      Start  1: phase1_spsc_smoke
+12/15 Test  #8: phase4_config_validation_smoke .......   Passed    0.28 sec
+      Start  9: phase5_spsc_concurrency_smoke
+13/15 Test  #1: phase1_spsc_smoke ....................   Passed    0.26 sec
+      Start 10: phase5_spsc_wraparound_smoke
+14/15 Test  #9: phase5_spsc_concurrency_smoke ........   Passed    0.24 sec
+15/15 Test #10: phase5_spsc_wraparound_smoke .........   Passed    0.26 sec
+
+100% tests passed out of 15
+
+Total Test time (real) =   3.36 sec

@@ -1,0 +1,267 @@
+Test project /local/local_host/admission/low-latency-lob-engine/build
+        Start 120: generate_test_capture
+        Start  84: interpretation_client_chained_rotation_failure_campaign
+  1/131 Test #120: generate_test_capture .................................................   Passed    0.10 sec
+        Start  69: async_interpretation_delivery_catalog_chain_rotation_failures
+  2/131 Test  #69: async_interpretation_delivery_catalog_chain_rotation_failures .........   Passed    3.60 sec
+        Start  83: interpretation_client_rotation_failure_campaign
+  3/131 Test  #84: interpretation_client_chained_rotation_failure_campaign ...............   Passed    5.37 sec
+        Start  70: async_interpretation_delivery_rotation_failures
+  4/131 Test  #83: interpretation_client_rotation_failure_campaign .......................   Passed    2.24 sec
+        Start  27: segmented_rotation_failure_campaign
+  5/131 Test  #70: async_interpretation_delivery_rotation_failures .......................   Passed    1.16 sec
+        Start  29: segmented_reclamation_plan
+  6/131 Test  #27: segmented_rotation_failure_campaign ...................................   Passed    1.84 sec
+        Start  28: segmented_compaction_failure_campaign
+  7/131 Test  #29: segmented_reclamation_plan ............................................   Passed    1.75 sec
+        Start  57: interpretation_delivery_catalog_epoch_transaction_failures
+  8/131 Test  #57: interpretation_delivery_catalog_epoch_transaction_failures ............   Passed    1.24 sec
+        Start  26: segmented_transactional_restart
+  9/131 Test  #28: segmented_compaction_failure_campaign .................................   Passed    2.09 sec
+        Start 117: portable_runtime_cycle
+ 10/131 Test  #26: segmented_transactional_restart .......................................   Passed    0.52 sec
+        Start 124: smoke_pipeline
+ 11/131 Test #117: portable_runtime_cycle ................................................   Passed    0.70 sec
+        Start  54: interpretation_delivery_catalog_chain_rotation_transaction_failures
+ 12/131 Test #124: smoke_pipeline ........................................................   Passed    0.66 sec
+        Start   4: stress_engine
+ 13/131 Test  #54: interpretation_delivery_catalog_chain_rotation_transaction_failures ...   Passed    0.67 sec
+        Start  65: interpretation_delivery_rotation_failures
+ 14/131 Test   #4: stress_engine .........................................................   Passed    0.70 sec
+        Start   3: lob_engine
+ 15/131 Test   #3: lob_engine ............................................................   Passed    0.43 sec
+        Start  91: manifest_failure_campaign
+ 16/131 Test  #65: interpretation_delivery_rotation_failures .............................   Passed    0.60 sec
+        Start  50: interpretation_delivery_catalog_chain_bootstrap_failures
+ 17/131 Test  #91: manifest_failure_campaign .............................................   Passed    0.53 sec
+        Start  25: transactional_restart
+ 18/131 Test  #50: interpretation_delivery_catalog_chain_bootstrap_failures ..............   Passed    0.64 sec
+        Start  48: interpretation_delivery_catalog_chain_authority
+ 19/131 Test  #25: transactional_restart .................................................   Passed    0.21 sec
+        Start 123: ingestion_pipeline
+ 20/131 Test  #48: interpretation_delivery_catalog_chain_authority .......................   Passed    0.28 sec
+        Start  45: interpretation_delivery_catalog_chain_file_verifier
+ 21/131 Test #123: ingestion_pipeline ....................................................   Passed    0.45 sec
+        Start 109: nasdaq_pipeline
+ 22/131 Test  #45: interpretation_delivery_catalog_chain_file_verifier ...................   Passed    0.30 sec
+        Start  63: interpretation_delivery_segment_recovery
+ 23/131 Test #109: nasdaq_pipeline .......................................................   Passed    0.16 sec
+        Start 116: phase2_end_to_end
+ 24/131 Test  #63: interpretation_delivery_segment_recovery ..............................   Passed    0.28 sec
+        Start  38: interpretation_delivery_file
+ 25/131 Test #116: phase2_end_to_end .....................................................   Passed    0.31 sec
+        Start  64: interpretation_delivery_bootstrap_failures
+ 26/131 Test  #38: interpretation_delivery_file ..........................................   Passed    0.32 sec
+        Start 110: packet_encoder
+ 27/131 Test #110: packet_encoder ........................................................   Passed    0.00 sec
+        Start 100: mold_udp64
+ 28/131 Test #100: mold_udp64 ............................................................   Passed    0.00 sec
+        Start 101: network_frames
+ 29/131 Test #101: network_frames ........................................................   Passed    0.00 sec
+        Start  24: journal_file
+ 30/131 Test  #64: interpretation_delivery_bootstrap_failures ............................   Passed    0.29 sec
+        Start  88: persistence_crash_campaign
+ 31/131 Test  #24: journal_file ..........................................................   Passed    0.25 sec
+        Start  11: channel_rebuild_owner
+ 32/131 Test  #88: persistence_crash_campaign ............................................   Passed    0.44 sec
+        Start 129: lob_interpretation_client_usage
+ 33/131 Test  #11: channel_rebuild_owner .................................................   Passed    0.31 sec
+        Start  37: interpretation_delivery_codec
+ 34/131 Test  #37: interpretation_delivery_codec .........................................   Passed    0.15 sec
+        Start  51: interpretation_delivery_catalog_chain_recovery
+ 35/131 Test #129: lob_interpretation_client_usage .......................................   Passed    0.29 sec
+        Start  15: state_digest
+ 36/131 Test  #51: interpretation_delivery_catalog_chain_recovery ........................   Passed    0.33 sec
+        Start  60: interpretation_delivery_segment_rotation
+ 37/131 Test  #15: state_digest ..........................................................   Passed    0.33 sec
+        Start 105: nasdaq_itch50_admin
+ 38/131 Test  #60: interpretation_delivery_segment_rotation ..............................   Passed    0.40 sec
+        Start 102: engine_apply
+ 39/131 Test #105: nasdaq_itch50_admin ...................................................   Passed    0.46 sec
+        Start 106: nasdaq_itch50_auction
+ 40/131 Test #102: engine_apply ..........................................................   Passed    0.34 sec
+        Start  43: interpretation_delivery_catalog_chain
+ 41/131 Test #106: nasdaq_itch50_auction .................................................   Passed    0.37 sec
+        Start 108: nasdaq_itch50_trades
+ 42/131 Test  #43: interpretation_delivery_catalog_chain .................................   Passed    0.36 sec
+        Start  98: normalized_events
+ 43/131 Test  #98: normalized_events .....................................................   Passed    0.00 sec
+        Start  14: state_consistency
+ 44/131 Test #108: nasdaq_itch50_trades ..................................................   Passed    0.26 sec
+        Start  19: state_restore
+ 45/131 Test  #14: state_consistency .....................................................   Passed    0.27 sec
+        Start  46: interpretation_delivery_catalog_chain_file
+ 46/131 Test  #19: state_restore .........................................................   Passed    0.35 sec
+        Start 107: nasdaq_itch50_orders
+ 47/131 Test  #46: interpretation_delivery_catalog_chain_file ............................   Passed    0.32 sec
+        Start  96: domain_types
+ 48/131 Test  #96: domain_types ..........................................................   Passed    0.00 sec
+        Start  42: interpretation_delivery_segment_catalog
+ 49/131 Test #107: nasdaq_itch50_orders ..................................................   Passed    0.24 sec
+        Start   8: session_sequence
+ 50/131 Test   #8: session_sequence ......................................................   Passed    0.00 sec
+        Start  49: interpretation_delivery_catalog_chain_bootstrap
+ 51/131 Test  #42: interpretation_delivery_segment_catalog ...............................   Passed    0.25 sec
+        Start  41: segmented_interpretation_delivery
+ 52/131 Test  #49: interpretation_delivery_catalog_chain_bootstrap .......................   Passed    0.29 sec
+        Start 103: legacy_adapter
+ 53/131 Test  #41: segmented_interpretation_delivery .....................................   Passed    0.26 sec
+        Start  89: persistence_io_failures
+ 54/131 Test #103: legacy_adapter ........................................................   Passed    0.42 sec
+        Start  12: bounded_message_buffer
+ 55/131 Test  #12: bounded_message_buffer ................................................   Passed    0.15 sec
+        Start  97: portable_binary
+ 56/131 Test  #97: portable_binary .......................................................   Passed    0.00 sec
+        Start  39: interpretation_delivery_io_failures
+ 57/131 Test  #89: persistence_io_failures ...............................................   Passed    0.62 sec
+        Start   9: session_identity_guard
+ 58/131 Test   #9: session_identity_guard ................................................   Passed    0.00 sec
+        Start  23: journal_batch_codec
+ 59/131 Test  #39: interpretation_delivery_io_failures ...................................   Passed    0.14 sec
+        Start  18: match_registry
+ 60/131 Test  #23: journal_batch_codec ...................................................   Passed    0.13 sec
+        Start  44: interpretation_delivery_catalog_chain_verifier
+ 61/131 Test  #18: match_registry ........................................................   Passed    0.26 sec
+        Start 114: scenario_emitter
+ 62/131 Test #114: scenario_emitter ......................................................   Passed    0.00 sec
+        Start  22: journal_event_codec
+ 63/131 Test  #44: interpretation_delivery_catalog_chain_verifier ........................   Passed    0.24 sec
+        Start  99: itch50_wire
+ 64/131 Test  #99: itch50_wire ...........................................................   Passed    0.00 sec
+        Start 113: scenario_pcap
+ 65/131 Test  #22: journal_event_codec ...................................................   Passed    0.23 sec
+        Start 115: scenario_mutation
+ 66/131 Test #115: scenario_mutation .....................................................   Passed    0.00 sec
+        Start  82: interpretation_client_chained_delivery
+ 67/131 Test #113: scenario_pcap .........................................................   Passed    0.25 sec
+        Start  16: auxiliary_state
+ 68/131 Test  #82: interpretation_client_chained_delivery ................................   Passed    0.32 sec
+        Start  10: channel_rebuild_coordinator
+ 69/131 Test  #10: channel_rebuild_coordinator ...........................................   Passed    0.00 sec
+        Start 112: scenario_dsl
+ 70/131 Test #112: scenario_dsl ..........................................................   Passed    0.00 sec
+        Start 104: nasdaq_itch50_adapter
+ 71/131 Test  #16: auxiliary_state .......................................................   Passed    0.27 sec
+        Start  20: snapshot_record_codec
+ 72/131 Test #104: nasdaq_itch50_adapter .................................................   Passed    0.19 sec
+        Start  17: order_attribution
+ 73/131 Test  #20: snapshot_record_codec .................................................   Passed    0.25 sec
+        Start  56: interpretation_delivery_catalog_epoch_transaction
+ 74/131 Test  #17: order_attribution .....................................................   Passed    0.28 sec
+        Start 111: itch50_encoder
+ 75/131 Test  #56: interpretation_delivery_catalog_epoch_transaction .....................   Passed    0.35 sec
+        Start  67: async_interpretation_delivery_file_sink
+ 76/131 Test #111: itch50_encoder ........................................................   Passed    0.28 sec
+        Start  90: persistence_manifest
+ 77/131 Test  #67: async_interpretation_delivery_file_sink ...............................   Passed    0.28 sec
+        Start  21: snapshot_event_codec
+ 78/131 Test  #90: persistence_manifest ..................................................   Passed    0.32 sec
+        Start  40: interpretation_delivery_crash_campaign
+ 79/131 Test  #21: snapshot_event_codec ..................................................   Passed    0.19 sec
+        Start  13: recovery_retry_scheduler
+ 80/131 Test  #13: recovery_retry_scheduler ..............................................   Passed    0.00 sec
+        Start  95: segmented_journal
+ 81/131 Test  #40: interpretation_delivery_crash_campaign ................................   Passed    0.23 sec
+        Start  59: interpretation_delivery_catalog_failures
+ 82/131 Test  #95: segmented_journal .....................................................   Passed    0.28 sec
+        Start 118: runtime_config
+ 83/131 Test  #59: interpretation_delivery_catalog_failures ..............................   Passed    0.29 sec
+        Start  47: interpretation_delivery_catalog_chain_failures
+ 84/131 Test #118: runtime_config ........................................................   Passed    0.26 sec
+        Start  36: streaming_interpretation_delivery_queue
+ 85/131 Test  #47: interpretation_delivery_catalog_chain_failures ........................   Passed    0.32 sec
+        Start  66: interpretation_delivery_rotation_policy
+ 86/131 Test  #36: streaming_interpretation_delivery_queue ...............................   Passed    0.34 sec
+        Start  33: interpretation_consumer
+ 87/131 Test  #66: interpretation_delivery_rotation_policy ...............................   Passed    0.31 sec
+        Start  55: interpretation_delivery_catalog_epoch_transition
+ 88/131 Test  #33: interpretation_consumer ...............................................   Passed    0.31 sec
+        Start   2: professional_features
+ 89/131 Test  #55: interpretation_delivery_catalog_epoch_transition ......................   Passed    0.25 sec
+        Start 125: lob_engine_usage
+ 90/131 Test   #2: professional_features .................................................   Passed    0.30 sec
+        Start  32: interpretation_protocol
+ 91/131 Test #125: lob_engine_usage ......................................................   Passed    0.30 sec
+        Start  87: portable_runtime_persistence
+ 92/131 Test  #32: interpretation_protocol ...............................................   Passed    0.27 sec
+        Start  93: journal_segment_catalog_failures
+ 93/131 Test  #87: portable_runtime_persistence ..........................................   Passed    0.34 sec
+        Start  81: interpretation_client_config
+ 94/131 Test  #93: journal_segment_catalog_failures ......................................   Passed    0.30 sec
+        Start  53: interpretation_delivery_catalog_chain_rotation_transaction
+ 95/131 Test  #81: interpretation_client_config ..........................................   Passed    0.42 sec
+        Start  85: interpretation_client_operability
+ 96/131 Test  #53: interpretation_delivery_catalog_chain_rotation_transaction ............   Passed    0.43 sec
+        Start  61: interpretation_delivery_segment_authority
+ 97/131 Test  #85: interpretation_client_operability .....................................   Passed    0.24 sec
+        Start  68: async_interpretation_delivery_catalog_chain_rotation
+ 98/131 Test  #61: interpretation_delivery_segment_authority .............................   Passed    0.27 sec
+        Start  62: interpretation_delivery_segment_bootstrap
+ 99/131 Test  #68: async_interpretation_delivery_catalog_chain_rotation ..................   Passed    0.27 sec
+        Start 119: correctness
+100/131 Test  #62: interpretation_delivery_segment_bootstrap .............................   Passed    0.27 sec
+        Start  94: segment_catalog_authority
+101/131 Test #119: correctness ...........................................................   Passed    0.26 sec
+        Start  30: normalized_event_commit
+102/131 Test  #94: segment_catalog_authority .............................................   Passed    0.24 sec
+        Start 126: lob_live_usage
+103/131 Test  #30: normalized_event_commit ...............................................   Passed    0.27 sec
+        Start  71: interpretation_transport
+104/131 Test #126: lob_live_usage ........................................................   Passed    0.28 sec
+        Start  34: interpretation_delivery
+105/131 Test  #71: interpretation_transport ..............................................   Passed    0.24 sec
+        Start   1: reliability
+106/131 Test  #34: interpretation_delivery ...............................................   Passed    0.29 sec
+        Start  80: interpretation_client_supervisor
+107/131 Test   #1: reliability ...........................................................   Passed    0.30 sec
+        Start 128: lob_sim_usage
+108/131 Test #128: lob_sim_usage .........................................................   Passed    0.01 sec
+        Start  92: journal_segment_catalog
+109/131 Test  #80: interpretation_client_supervisor ......................................   Passed    0.26 sec
+        Start  35: bounded_interpretation_delivery_queue
+110/131 Test  #92: journal_segment_catalog ...............................................   Passed    0.24 sec
+        Start  58: interpretation_delivery_segment_catalog_file
+111/131 Test  #35: bounded_interpretation_delivery_queue .................................   Passed    0.30 sec
+        Start  86: deterministic_replay_probe
+112/131 Test  #58: interpretation_delivery_segment_catalog_file ..........................   Passed    0.31 sec
+        Start  31: interpretation_export
+113/131 Test  #86: deterministic_replay_probe ............................................   Passed    0.26 sec
+        Start  75: interpretation_replay_transport
+114/131 Test  #31: interpretation_export .................................................   Passed    0.28 sec
+        Start  72: interpretation_publication_bridge
+115/131 Test  #75: interpretation_replay_transport .......................................   Passed    0.39 sec
+        Start 127: lob_replay_usage
+116/131 Test  #72: interpretation_publication_bridge .....................................   Passed    0.58 sec
+        Start   6: order_map
+117/131 Test   #6: order_map .............................................................   Passed    0.00 sec
+        Start 121: pcap_reader
+118/131 Test #127: lob_replay_usage ......................................................   Passed    0.47 sec
+        Start 122: pcap_validation
+119/131 Test #121: pcap_reader ...........................................................   Passed    0.42 sec
+        Start   5: stable_vector
+120/131 Test   #5: stable_vector .........................................................   Passed    0.01 sec
+        Start  78: interpretation_recovery_client
+121/131 Test #122: pcap_validation .......................................................   Passed    0.42 sec
+        Start  77: interpretation_recovery_state_machine
+122/131 Test  #78: interpretation_recovery_client ........................................   Passed    0.26 sec
+        Start  76: interpretation_replay_validator
+123/131 Test  #77: interpretation_recovery_state_machine .................................   Passed    0.27 sec
+        Start   7: bounded_hash_map
+124/131 Test   #7: bounded_hash_map ......................................................   Passed    0.00 sec
+        Start  79: interpretation_reconnect_policy
+125/131 Test  #76: interpretation_replay_validator .......................................   Passed    0.27 sec
+        Start  73: interpretation_control_transport
+126/131 Test  #79: interpretation_reconnect_policy .......................................   Passed    0.27 sec
+        Start  52: interpretation_delivery_catalog_chain_rotation
+127/131 Test  #73: interpretation_control_transport ......................................   Passed    0.28 sec
+        Start  74: interpretation_replay_history
+128/131 Test  #52: interpretation_delivery_catalog_chain_rotation ........................   Passed    0.31 sec
+        Start 130: lob_live_rejects_replay_config
+129/131 Test #130: lob_live_rejects_replay_config ........................................   Passed    0.01 sec
+        Start 131: lob_replay_rejects_live_config
+130/131 Test #131: lob_replay_rejects_live_config ........................................   Passed    0.01 sec
+131/131 Test  #74: interpretation_replay_history .........................................   Passed    0.32 sec
+
+100% tests passed out of 131
+
+Total Test time (real) =  26.49 sec

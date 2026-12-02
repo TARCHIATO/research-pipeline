@@ -1,0 +1,7 @@
+file(REMOVE_RECURSE "${OUTPUT_ROOT}")
+file(MAKE_DIRECTORY "${OUTPUT_ROOT}")
+execute_process(COMMAND "${APP}" matrix "${OUTPUT_ROOT}/run" "${MODE}" "${POLICY}" RESULT_VARIABLE result ERROR_VARIABLE stderr OUTPUT_VARIABLE stdout)
+if(NOT result EQUAL 0)
+  message(FATAL_ERROR "G1 matrix ${MODE}/${POLICY}: ${stderr}")
+endif()
+message(STATUS "${stdout}")

@@ -1,0 +1,141 @@
+Test project /local/local_host/admission/research-pipeline/build-pipeline-native-lto
+      Start 146: rp_cost_policy_oracle
+ 1/68 Test #146: rp_cost_policy_oracle .................   Passed    0.15 sec
+      Start 147: rp_cost_policy_costs
+ 2/68 Test #147: rp_cost_policy_costs ..................   Passed    0.00 sec
+      Start 148: rp_cost_policy_guards
+ 3/68 Test #148: rp_cost_policy_guards .................   Passed    0.00 sec
+      Start 149: rp_cost_policy_commitments
+ 4/68 Test #149: rp_cost_policy_commitments ............   Passed    0.00 sec
+      Start 150: rp_cost_policy_lifecycle
+ 5/68 Test #150: rp_cost_policy_lifecycle ..............   Passed    0.00 sec
+      Start 396: rp_forecast_native_contract
+ 6/68 Test #396: rp_forecast_native_contract ...........   Passed    0.13 sec
+      Start 397: rp_forecast_native_codec
+ 7/68 Test #397: rp_forecast_native_codec ..............   Passed    0.01 sec
+      Start 398: rp_forecast_native_features
+ 8/68 Test #398: rp_forecast_native_features ...........   Passed    0.03 sec
+      Start 399: rp_forecast_native_flow
+ 9/68 Test #399: rp_forecast_native_flow ...............   Passed    0.02 sec
+      Start 400: rp_forecast_native_causality
+10/68 Test #400: rp_forecast_native_causality ..........   Passed    0.00 sec
+      Start 839: rp_native_calibration_epoch
+11/68 Test #839: rp_native_calibration_epoch ...........   Passed    0.12 sec
+      Start 840: rp_native_calibration_gap
+12/68 Test #840: rp_native_calibration_gap .............   Passed    0.00 sec
+      Start 841: rp_native_calibration_duplicate
+13/68 Test #841: rp_native_calibration_duplicate .......   Passed    0.00 sec
+      Start 842: rp_native_calibration_clock
+14/68 Test #842: rp_native_calibration_clock ...........   Passed    0.00 sec
+      Start 843: rp_native_calibration_partial
+15/68 Test #843: rp_native_calibration_partial .........   Passed    0.00 sec
+      Start 844: rp_native_calibration_missing
+16/68 Test #844: rp_native_calibration_missing .........   Passed    0.00 sec
+      Start 845: rp_native_calibration_perfect
+17/68 Test #845: rp_native_calibration_perfect .........   Passed    0.00 sec
+      Start 846: rp_native_calibration_alternating
+18/68 Test #846: rp_native_calibration_alternating .....   Passed    0.00 sec
+      Start 847: rp_native_calibration_zero
+19/68 Test #847: rp_native_calibration_zero ............   Passed    0.00 sec
+      Start 848: rp_native_calibration_nan
+20/68 Test #848: rp_native_calibration_nan .............   Passed    0.00 sec
+      Start 849: rp_native_calibration_variance
+21/68 Test #849: rp_native_calibration_variance ........   Passed    0.00 sec
+      Start 850: rp_native_calibration_quantiles
+22/68 Test #850: rp_native_calibration_quantiles .......   Passed    0.00 sec
+      Start 851: rp_decision_explanation_cost
+23/68 Test #851: rp_decision_explanation_cost ..........   Passed    0.12 sec
+      Start 852: rp_decision_explanation_risk
+24/68 Test #852: rp_decision_explanation_risk ..........   Passed    0.00 sec
+      Start 853: rp_decision_explanation_ambiguity
+25/68 Test #853: rp_decision_explanation_ambiguity .....   Passed    0.00 sec
+      Start 854: rp_decision_explanation_trade
+26/68 Test #854: rp_decision_explanation_trade .........   Passed    0.00 sec
+      Start 855: rp_decision_explanation_permission
+27/68 Test #855: rp_decision_explanation_permission ....   Passed    0.00 sec
+      Start 856: rp_decision_explanation_pending
+28/68 Test #856: rp_decision_explanation_pending .......   Passed    0.00 sec
+      Start 857: rp_decision_explanation_reached
+29/68 Test #857: rp_decision_explanation_reached .......   Passed    0.00 sec
+      Start 858: rp_decision_explanation_nonflat
+30/68 Test #858: rp_decision_explanation_nonflat .......   Passed    0.00 sec
+      Start 859: rp_decision_explanation_tie
+31/68 Test #859: rp_decision_explanation_tie ...........   Passed    0.00 sec
+      Start 860: rp_decision_explanation_unavailable
+32/68 Test #860: rp_decision_explanation_unavailable ...   Passed    0.00 sec
+      Start 861: rp_decision_explanation_future
+33/68 Test #861: rp_decision_explanation_future ........   Passed    0.00 sec
+      Start 862: rp_decision_explanation_grid
+34/68 Test #862: rp_decision_explanation_grid ..........   Passed    0.00 sec
+      Start 863: rp_decision_explanation_numeric
+35/68 Test #863: rp_decision_explanation_numeric .......   Passed    0.00 sec
+      Start 864: rp_decision_explanation_mismatch
+36/68 Test #864: rp_decision_explanation_mismatch ......   Passed    0.00 sec
+      Start 865: rp_decision_explanation_asymmetric
+37/68 Test #865: rp_decision_explanation_asymmetric ....   Passed    0.00 sec
+      Start 888: rp_odd_forecast_analytic
+38/68 Test #888: rp_odd_forecast_analytic ..............   Passed    0.12 sec
+      Start 889: rp_odd_forecast_symmetry
+39/68 Test #889: rp_odd_forecast_symmetry ..............   Passed    0.00 sec
+      Start 890: rp_odd_forecast_counts
+40/68 Test #890: rp_odd_forecast_counts ................   Passed    0.00 sec
+      Start 891: rp_odd_forecast_residuals
+41/68 Test #891: rp_odd_forecast_residuals .............   Passed    0.00 sec
+      Start 892: rp_odd_forecast_constant
+42/68 Test #892: rp_odd_forecast_constant ..............   Passed    0.00 sec
+      Start 893: rp_odd_forecast_collinear
+43/68 Test #893: rp_odd_forecast_collinear .............   Passed    0.00 sec
+      Start 894: rp_odd_forecast_causal
+44/68 Test #894: rp_odd_forecast_causal ................   Passed    0.00 sec
+      Start 895: rp_odd_forecast_future
+45/68 Test #895: rp_odd_forecast_future ................   Passed    0.00 sec
+      Start 896: rp_odd_forecast_incompatible
+46/68 Test #896: rp_odd_forecast_incompatible ..........   Passed    0.00 sec
+      Start 897: rp_odd_forecast_missing
+47/68 Test #897: rp_odd_forecast_missing ...............   Passed    0.00 sec
+      Start 898: rp_odd_forecast_numeric
+48/68 Test #898: rp_odd_forecast_numeric ...............   Passed    0.00 sec
+      Start 899: rp_odd_forecast_codec
+49/68 Test #899: rp_odd_forecast_codec .................   Passed    0.00 sec
+      Start 900: rp_odd_forecast_guards
+50/68 Test #900: rp_odd_forecast_guards ................   Passed    0.00 sec
+      Start 901: rp_odd_forecast_cancellation
+51/68 Test #901: rp_odd_forecast_cancellation ..........   Passed    0.00 sec
+      Start 902: rp_odd_native_hashes
+52/68 Test #902: rp_odd_native_hashes ..................   Passed    0.12 sec
+      Start 903: rp_odd_native_plain
+53/68 Test #903: rp_odd_native_plain ...................   Passed    0.00 sec
+      Start 904: rp_odd_native_asymmetry
+54/68 Test #904: rp_odd_native_asymmetry ...............   Passed    0.00 sec
+      Start 905: rp_odd_native_version
+55/68 Test #905: rp_odd_native_version .................   Passed    0.00 sec
+      Start 906: rp_odd_native_controls
+56/68 Test #906: rp_odd_native_controls ................   Passed    0.00 sec
+      Start 907: rp_odd_native_epoch
+57/68 Test #907: rp_odd_native_epoch ...................   Passed    0.00 sec
+      Start 908: rp_odd_native_future
+58/68 Test #908: rp_odd_native_future ..................   Passed    0.00 sec
+      Start 909: rp_odd_native_tick
+59/68 Test #909: rp_odd_native_tick ....................   Passed    0.00 sec
+      Start 910: rp_odd_native_latency
+60/68 Test #910: rp_odd_native_latency .................   Passed    0.00 sec
+      Start 911: rp_odd_native_horizon
+61/68 Test #911: rp_odd_native_horizon .................   Passed    0.00 sec
+      Start 912: rp_odd_native_fee
+62/68 Test #912: rp_odd_native_fee .....................   Passed    0.00 sec
+      Start 913: rp_odd_native_instrument
+63/68 Test #913: rp_odd_native_instrument ..............   Passed    0.00 sec
+      Start 914: rp_odd_native_publisher
+64/68 Test #914: rp_odd_native_publisher ...............   Passed    0.00 sec
+      Start 915: rp_odd_native_support
+65/68 Test #915: rp_odd_native_support .................   Passed    0.00 sec
+      Start 916: rp_odd_native_barrier
+66/68 Test #916: rp_odd_native_barrier .................   Passed    0.00 sec
+      Start 917: rp_odd_native_padding
+67/68 Test #917: rp_odd_native_padding .................   Passed    0.00 sec
+      Start 918: rp_odd_native_roundtrip
+68/68 Test #918: rp_odd_native_roundtrip ...............   Passed    0.00 sec
+
+100% tests passed out of 68
+
+Total Test time (real) =   0.95 sec

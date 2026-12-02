@@ -1,0 +1,5 @@
+@PACKAGE_INIT@
+
+include("${CMAKE_CURRENT_LIST_DIR}/macro_scale_bridgeTargets.cmake")
+
+check_required_components(macro_scale_bridge)

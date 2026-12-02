@@ -1,0 +1,7 @@
+Test project /local/local_host/admission/research-pipeline/build
+    Start 80: rp_epoch_native_process
+1/1 Test #80: rp_epoch_native_process ..........   Passed   36.92 sec
+
+100% tests passed out of 1
+
+Total Test time (real) =  36.93 sec

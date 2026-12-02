@@ -1,0 +1,213 @@
+Test project /local/local_host/admission/kinetic-lob-engine/build
+        Start   1: contract
+  1/104 Test   #1: contract .............................................   Passed    0.00 sec
+        Start   2: spsc_ring
+  2/104 Test   #2: spsc_ring ............................................   Passed    0.00 sec
+        Start   3: sequence_analyzer
+  3/104 Test   #3: sequence_analyzer ....................................   Passed    0.00 sec
+        Start   4: snapshot_buffer
+  4/104 Test   #4: snapshot_buffer ......................................   Passed    0.00 sec
+        Start   5: shadow_order_book
+  5/104 Test   #5: shadow_order_book ....................................   Passed    0.00 sec
+        Start   6: grid_density
+  6/104 Test   #6: grid_density .........................................   Passed    0.00 sec
+        Start   7: wendland_c2_kernel
+  7/104 Test   #7: wendland_c2_kernel ...................................   Passed    0.00 sec
+        Start   8: density_diagnostics
+  8/104 Test   #8: density_diagnostics ..................................   Passed    0.00 sec
+        Start   9: operator_split_solver
+  9/104 Test   #9: operator_split_solver ................................   Passed    0.00 sec
+        Start  10: pde_forcing_model
+ 10/104 Test  #10: pde_forcing_model ....................................   Passed    0.00 sec
+        Start  11: pde_acceptance_gate
+ 11/104 Test  #11: pde_acceptance_gate ..................................   Passed    0.00 sec
+        Start  12: bounded_pde_stepper
+ 12/104 Test  #12: bounded_pde_stepper ..................................   Passed    0.00 sec
+        Start  13: kinetic_pipeline
+ 13/104 Test  #13: kinetic_pipeline .....................................   Passed    0.00 sec
+        Start  14: pipeline_pde_runtime
+ 14/104 Test  #14: pipeline_pde_runtime .................................   Passed    0.00 sec
+        Start  15: pipeline_bounded_pde
+ 15/104 Test  #15: pipeline_bounded_pde .................................   Passed    0.00 sec
+        Start  16: feature_engine
+ 16/104 Test  #16: feature_engine .......................................   Passed    0.00 sec
+        Start  17: decayed_ofi
+ 17/104 Test  #17: decayed_ofi ..........................................   Passed    0.00 sec
+        Start  18: pipeline_stationary_ofi
+ 18/104 Test  #18: pipeline_stationary_ofi ..............................   Passed    0.00 sec
+        Start  19: multi_horizon_ofi
+ 19/104 Test  #19: multi_horizon_ofi ....................................   Passed    0.00 sec
+        Start  20: pipeline_multi_horizon_ofi
+ 20/104 Test  #20: pipeline_multi_horizon_ofi ...........................   Passed    0.00 sec
+        Start  21: ofi_deployment_gate
+ 21/104 Test  #21: ofi_deployment_gate ..................................   Passed    0.00 sec
+        Start  22: pipeline_ofi_deployment
+ 22/104 Test  #22: pipeline_ofi_deployment ..............................   Passed    0.00 sec
+        Start  23: multi_horizon_pressure
+ 23/104 Test  #23: multi_horizon_pressure ...............................   Passed    0.00 sec
+        Start  24: pipeline_multi_horizon_pressure
+ 24/104 Test  #24: pipeline_multi_horizon_pressure ......................   Passed    0.00 sec
+        Start  25: pressure_deployment_gate
+ 25/104 Test  #25: pressure_deployment_gate .............................   Passed    0.00 sec
+        Start  26: pipeline_pressure_deployment
+ 26/104 Test  #26: pipeline_pressure_deployment .........................   Passed    0.00 sec
+        Start  27: deterministic_signal
+ 27/104 Test  #27: deterministic_signal .................................   Passed    0.00 sec
+        Start  28: pressure_signal
+ 28/104 Test  #28: pressure_signal ......................................   Passed    0.00 sec
+        Start  29: pipeline_pressure_signal
+ 29/104 Test  #29: pipeline_pressure_signal .............................   Passed    0.00 sec
+        Start  30: signal_deployment_gate
+ 30/104 Test  #30: signal_deployment_gate ...............................   Passed    0.00 sec
+        Start  31: pipeline_signal_deployment
+ 31/104 Test  #31: pipeline_signal_deployment ...........................   Passed    0.00 sec
+        Start  32: signal_publication
+ 32/104 Test  #32: signal_publication ...................................   Passed    0.00 sec
+        Start  33: signal_publication_queue
+ 33/104 Test  #33: signal_publication_queue .............................   Passed    0.00 sec
+        Start  34: signal_epoch_gate
+ 34/104 Test  #34: signal_epoch_gate ....................................   Passed    0.00 sec
+        Start  35: signal_output_consumer
+ 35/104 Test  #35: signal_output_consumer ...............................   Passed    0.00 sec
+        Start  36: signal_wire_codec
+ 36/104 Test  #36: signal_wire_codec ....................................   Passed    0.00 sec
+        Start  37: signal_quarantine_archive
+ 37/104 Test  #37: signal_quarantine_archive ............................   Passed    0.00 sec
+        Start  38: signal_quarantine_archive_record
+ 38/104 Test  #38: signal_quarantine_archive_record .....................   Passed    0.00 sec
+        Start  39: signal_quarantine_archive_audit
+ 39/104 Test  #39: signal_quarantine_archive_audit ......................   Passed    0.00 sec
+        Start  40: signal_quarantine_replay_candidate
+ 40/104 Test  #40: signal_quarantine_replay_candidate ...................   Passed    0.00 sec
+        Start  41: signal_quarantine_replay_authorization
+ 41/104 Test  #41: signal_quarantine_replay_authorization ...............   Passed    0.00 sec
+        Start  42: signal_quarantine_offline_replay
+ 42/104 Test  #42: signal_quarantine_offline_replay .....................   Passed    0.00 sec
+        Start  43: signal_quarantine_offline_replay_session
+ 43/104 Test  #43: signal_quarantine_offline_replay_session .............   Passed    0.00 sec
+        Start  44: signal_quarantine_offline_replay_command
+ 44/104 Test  #44: signal_quarantine_offline_replay_command .............   Passed    0.00 sec
+        Start  45: signal_quarantine_offline_replay_supervisor
+ 45/104 Test  #45: signal_quarantine_offline_replay_supervisor ..........   Passed    0.00 sec
+        Start  46: signal_quarantine_offline_transcript_codec
+ 46/104 Test  #46: signal_quarantine_offline_transcript_codec ...........   Passed    0.00 sec
+        Start  47: signal_wire_adapter
+ 47/104 Test  #47: signal_wire_adapter ..................................   Passed    0.01 sec
+        Start  48: signal_transport_pump
+ 48/104 Test  #48: signal_transport_pump ................................   Passed    0.00 sec
+        Start  49: kernel_drop_counter
+ 49/104 Test  #49: kernel_drop_counter ..................................   Passed    0.00 sec
+        Start  50: signal_transport_session
+ 50/104 Test  #50: signal_transport_session .............................   Passed    0.00 sec
+        Start  51: signal_session_wire_codec
+ 51/104 Test  #51: signal_session_wire_codec ............................   Passed    0.00 sec
+        Start  52: pipeline_signal_publication
+ 52/104 Test  #52: pipeline_signal_publication ..........................   Passed    0.00 sec
+        Start  53: pipeline_signal_delivery
+ 53/104 Test  #53: pipeline_signal_delivery .............................   Passed    0.00 sec
+        Start  54: vectorized_density
+ 54/104 Test  #54: vectorized_density ...................................   Passed    0.00 sec
+        Start  55: conservative_density_parity
+ 55/104 Test  #55: conservative_density_parity ..........................   Passed    0.00 sec
+        Start  56: density_parity_gate
+ 56/104 Test  #56: density_parity_gate ..................................   Passed    0.00 sec
+        Start  57: pipeline_density_oracle
+ 57/104 Test  #57: pipeline_density_oracle ..............................   Passed    0.00 sec
+        Start  58: density_oracle_sampling
+ 58/104 Test  #58: density_oracle_sampling ..............................   Passed    0.00 sec
+        Start  59: density_evaluation_scheduler
+ 59/104 Test  #59: density_evaluation_scheduler .........................   Passed    0.00 sec
+        Start  60: scheduled_density_pipeline
+ 60/104 Test  #60: scheduled_density_pipeline ...........................   Passed    0.00 sec
+        Start  61: scheduled_consumer_pump
+ 61/104 Test  #61: scheduled_consumer_pump ..............................   Passed    0.00 sec
+        Start  62: latency_histogram
+ 62/104 Test  #62: latency_histogram ....................................   Passed    0.00 sec
+        Start  63: fault_injection
+ 63/104 Test  #63: fault_injection ......................................   Passed    0.00 sec
+        Start  64: replay_harness
+ 64/104 Test  #64: replay_harness .......................................   Passed    0.00 sec
+        Start  65: replay_trace
+ 65/104 Test  #65: replay_trace .........................................   Passed    0.00 sec
+        Start  66: snapshot_seed_replay
+ 66/104 Test  #66: snapshot_seed_replay .................................   Passed    0.00 sec
+        Start  67: state_vector
+ 67/104 Test  #67: state_vector .........................................   Passed    0.01 sec
+        Start  68: consumer_pump
+ 68/104 Test  #68: consumer_pump ........................................   Passed    0.00 sec
+        Start  69: ipc_abi
+ 69/104 Test  #69: ipc_abi ..............................................   Passed    0.00 sec
+        Start  70: consumer_metrics
+ 70/104 Test  #70: consumer_metrics .....................................   Passed    0.00 sec
+        Start  71: thread_affinity
+ 71/104 Test  #71: thread_affinity ......................................   Passed    0.00 sec
+        Start  72: latency_gate
+ 72/104 Test  #72: latency_gate .........................................   Passed    0.00 sec
+        Start  73: affinity_matrix
+ 73/104 Test  #73: affinity_matrix ......................................   Passed    0.00 sec
+        Start  74: latency_campaign
+ 74/104 Test  #74: latency_campaign .....................................   Passed    0.00 sec
+        Start  75: cpu_topology
+ 75/104 Test  #75: cpu_topology .........................................   Passed    0.00 sec
+        Start  76: clock_domain
+ 76/104 Test  #76: clock_domain .........................................   Passed    0.00 sec
+        Start  77: host_clock
+ 77/104 Test  #77: host_clock ...........................................   Passed    0.00 sec
+        Start  78: clock_trace_collector
+ 78/104 Test  #78: clock_trace_collector ................................   Passed    0.00 sec
+        Start  79: clock_calibration_session
+ 79/104 Test  #79: clock_calibration_session ............................   Passed    0.00 sec
+        Start  80: clock_profile_publisher
+ 80/104 Test  #80: clock_profile_publisher ..............................   Passed    0.01 sec
+        Start  81: clock_profile_lease
+ 81/104 Test  #81: clock_profile_lease ..................................   Passed    0.00 sec
+        Start  82: leased_end_to_end_latency
+ 82/104 Test  #82: leased_end_to_end_latency ............................   Passed    0.00 sec
+        Start  83: leased_profile_rotation
+ 83/104 Test  #83: leased_profile_rotation ..............................   Passed    0.00 sec
+        Start  84: clock_profile_refresh_scheduler
+ 84/104 Test  #84: clock_profile_refresh_scheduler ......................   Passed    0.00 sec
+        Start  85: clock_calibration_profile
+ 85/104 Test  #85: clock_calibration_profile ............................   Passed    0.00 sec
+        Start  86: clock_calibration_trace
+ 86/104 Test  #86: clock_calibration_trace ..............................   Passed    0.00 sec
+        Start  87: clock_calibration_report
+ 87/104 Test  #87: clock_calibration_report .............................   Passed    0.00 sec
+        Start  88: clock_calibration_deployment
+ 88/104 Test  #88: clock_calibration_deployment .........................   Passed    0.00 sec
+        Start  89: clock_calibration_trace_codec
+ 89/104 Test  #89: clock_calibration_trace_codec ........................   Passed    0.00 sec
+        Start  90: clock_calibration_wire_replay
+ 90/104 Test  #90: clock_calibration_wire_replay ........................   Passed    0.00 sec
+        Start  91: latency_campaign_runner
+ 91/104 Test  #91: latency_campaign_runner ..............................   Passed    0.00 sec
+        Start  92: end_to_end_latency_campaign
+ 92/104 Test  #92: end_to_end_latency_campaign ..........................   Passed    0.00 sec
+        Start  93: unix_datagram_signal_endpoint
+ 93/104 Test  #93: unix_datagram_signal_endpoint ........................   Passed    0.00 sec
+        Start  94: posix_signal_quarantine_archive
+ 94/104 Test  #94: posix_signal_quarantine_archive ......................   Passed    0.01 sec
+        Start  95: posix_signal_quarantine_archive_scanner
+ 95/104 Test  #95: posix_signal_quarantine_archive_scanner ..............   Passed    0.01 sec
+        Start  96: signal_quarantine_offline_replay_integration
+ 96/104 Test  #96: signal_quarantine_offline_replay_integration .........   Passed    0.01 sec
+        Start  97: posix_signal_quarantine_offline_replay_bridge
+ 97/104 Test  #97: posix_signal_quarantine_offline_replay_bridge ........   Passed    0.01 sec
+        Start  98: posix_signal_quarantine_offline_transcript_archive
+ 98/104 Test  #98: posix_signal_quarantine_offline_transcript_archive ...   Passed    0.00 sec
+        Start  99: unix_datagram_signal_receiver
+ 99/104 Test  #99: unix_datagram_signal_receiver ........................   Passed    0.00 sec
+        Start 100: unix_datagram_signal_session_binding
+100/104 Test #100: unix_datagram_signal_session_binding .................   Passed    0.00 sec
+        Start 101: unix_datagram_signal_session_coordinator
+101/104 Test #101: unix_datagram_signal_session_coordinator .............   Passed    0.01 sec
+        Start 102: ipc_cross_process
+102/104 Test #102: ipc_cross_process ....................................   Passed    0.00 sec
+        Start 103: named_shm_region
+103/104 Test #103: named_shm_region .....................................   Passed    0.00 sec
+        Start 104: posix_shm_ring
+104/104 Test #104: posix_shm_ring .......................................   Passed    0.00 sec
+
+100% tests passed out of 104
+
+Total Test time (real) =   0.25 sec

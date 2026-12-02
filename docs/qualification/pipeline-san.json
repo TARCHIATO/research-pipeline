@@ -1,0 +1,69 @@
+{
+  "name": "pipeline-san",
+  "repo": "research-pipeline",
+  "flags": [
+    "-DRP_SANITIZERS=ON",
+    "-DRP_NATIVE=OFF"
+  ],
+  "targets": [
+    "odd_native_tests",
+    "odd_forecast_tests",
+    "native_calibration_tests",
+    "decision_explanation_tests",
+    "cost_policy_tests",
+    "forecast_native_tests"
+  ],
+  "regex": "^rp_(odd_native_.*|odd_forecast_.*|native_calibration_.*|decision_explanation_.*|cost_policy_.*|forecast_native_(contract|codec|features|flow|causality))$",
+  "repeat": null,
+  "post": null,
+  "build_type": "Debug",
+  "expected_config_failure": false,
+  "steps": [
+    {
+      "step": "configure",
+      "command": [
+        "cmake",
+        "-S",
+        "/local/local_host/admission/research-pipeline",
+        "-B",
+        "/local/local_host/admission/research-pipeline/build-pipeline-san",
+        "-DCMAKE_BUILD_TYPE=Debug",
+        "-DCMAKE_CXX_COMPILER=/usr/bin/clang++",
+        "-DRP_SANITIZERS=ON",
+        "-DRP_NATIVE=OFF"
+      ],
+      "exit_code": 0,
+      "seconds": 2.950563125000002
+    },
+    {
+      "step": "build",
+      "command": [
+        "cmake",
+        "--build",
+        "/local/local_host/admission/research-pipeline/build-pipeline-san",
+        "--parallel",
+        "2",
+        "--target",
+        "odd_native_tests",
+        "odd_forecast_tests",
+        "native_calibration_tests",
+        "decision_explanation_tests",
+        "cost_policy_tests",
+        "forecast_native_tests"
+      ],
+      "exit_code": 0,
+      "seconds": 95.14557054100001
+    },
+    {
+      "step": "tests",
+      "command": [
+        "/bin/sh",
+        "-c",
+        "ulimit -s 32768; exec ctest --test-dir /local/local_host/admission/research-pipeline/build-pipeline-san --output-on-failure --timeout 120 -j 1 --output-junit /local/local_host/admission/.validation/final-review/pipeline-san.xml -R '^rp_(odd_native_.*|odd_forecast_.*|native_calibration_.*|decision_explanation_.*|cost_policy_.*|forecast_native_(contract|codec|features|flow|causality))$'"
+      ],
+      "exit_code": 0,
+      "seconds": 6.210141625000006
+    }
+  ],
+  "status": "passed"
+}

@@ -1,0 +1,91 @@
+Test project /local/local_host/admission/k-lsv-pde-solver/build
+      Start  1: AlignedAllocator.AlignsDynamicStorageToCacheLine
+      Start  2: KLSVParams.AcceptsAdrDemonstrationParameters
+ 1/43 Test  #1: AlignedAllocator.AlignsDynamicStorageToCacheLine ........................   Passed    0.00 sec
+      Start  3: KLSVParams.RejectsInvalidCorrelation
+ 2/43 Test  #2: KLSVParams.AcceptsAdrDemonstrationParameters ............................   Passed    0.00 sec
+      Start  4: KLSVParams.RejectsDomainThatDoesNotContainSpot
+ 3/43 Test  #4: KLSVParams.RejectsDomainThatDoesNotContainSpot ..........................   Passed    0.00 sec
+      Start  5: KLSVParams.RejectsNonFiniteOptionalDomain
+ 4/43 Test  #3: KLSVParams.RejectsInvalidCorrelation ....................................   Passed    0.01 sec
+      Start  6: KLSVParams.RejectsTooSmallGrid
+ 5/43 Test  #5: KLSVParams.RejectsNonFiniteOptionalDomain ...............................   Passed    0.00 sec
+      Start  7: KLSVParams.RejectsOverflowingGridArea
+ 6/43 Test  #6: KLSVParams.RejectsTooSmallGrid ..........................................   Passed    0.01 sec
+      Start  8: KLSVParams.RejectsOverflowingTimeLayerCount
+ 7/43 Test  #7: KLSVParams.RejectsOverflowingGridArea ...................................   Passed    0.01 sec
+      Start  9: FinancialProperties.CallPriceDecreasesWithStrike
+ 8/43 Test  #8: KLSVParams.RejectsOverflowingTimeLayerCount .............................   Passed    0.01 sec
+      Start 10: FinancialProperties.PriceAndGreeksRespectCallBounds
+ 9/43 Test  #9: FinancialProperties.CallPriceDecreasesWithStrike ........................   Passed    0.03 sec
+      Start 11: FinancialProperties.FinalGridSatisfiesBoundaryContracts
+10/43 Test #11: FinancialProperties.FinalGridSatisfiesBoundaryContracts .................   Passed    0.01 sec
+      Start 12: FinancialProperties.RefinementImprovesBlackScholesPrice
+11/43 Test #12: FinancialProperties.RefinementImprovesBlackScholesPrice .................   Passed    0.06 sec
+      Start 13: FinancialProperties.ImpliedVolatilityInvertsBlackScholesPrice
+12/43 Test #13: FinancialProperties.ImpliedVolatilityInvertsBlackScholesPrice ...........   Passed    0.01 sec
+      Start 14: FinancialProperties.BlackScholesHandlesDeterministicAndExpiryLimits
+13/43 Test #14: FinancialProperties.BlackScholesHandlesDeterministicAndExpiryLimits .....   Passed    0.02 sec
+      Start 15: FinancialProperties.BlackScholesRejectsInvalidDomain
+14/43 Test #15: FinancialProperties.BlackScholesRejectsInvalidDomain ....................   Passed    0.01 sec
+      Start 16: FinancialProperties.ImpliedVolatilityHandlesArbitrageBounds
+15/43 Test #16: FinancialProperties.ImpliedVolatilityHandlesArbitrageBounds .............   Passed    0.01 sec
+      Start 17: AxisGrid.AnchorsEvenSizedSpotGridExactly
+16/43 Test #17: AxisGrid.AnchorsEvenSizedSpotGridExactly ................................   Passed    0.01 sec
+      Start 18: AxisGrid.AnchorsVarianceExactly
+17/43 Test #10: FinancialProperties.PriceAndGreeksRespectCallBounds .....................   Passed    0.15 sec
+      Start 19: AxisGrid.SupportsZeroBoundaryAnchor
+18/43 Test #18: AxisGrid.AnchorsVarianceExactly .........................................   Passed    0.01 sec
+      Start 20: AxisGrid.NonUniformWeightsDifferentiateQuadratic
+19/43 Test #19: AxisGrid.SupportsZeroBoundaryAnchor .....................................   Passed    0.01 sec
+      Start 21: AxisGrid.RejectsDegenerateDomain
+20/43 Test #20: AxisGrid.NonUniformWeightsDifferentiateQuadratic ........................   Passed    0.01 sec
+      Start 22: Grid2D.UsesDocumentedRowMajorLayout
+21/43 Test #21: AxisGrid.RejectsDegenerateDomain ........................................   Passed    0.01 sec
+      Start 23: Grid2D.RejectsOverflowingStorageBeforeAllocation
+22/43 Test #22: Grid2D.UsesDocumentedRowMajorLayout .....................................   Passed    0.01 sec
+      Start 24: TabulatedLiquiditySurface.InterpolatesBilinearFunction
+23/43 Test #23: Grid2D.RejectsOverflowingStorageBeforeAllocation ........................   Passed    0.01 sec
+      Start 25: TabulatedLiquiditySurface.ClampsCoordinatesAndSanitizesNonFiniteInput
+24/43 Test #24: TabulatedLiquiditySurface.InterpolatesBilinearFunction ..................   Passed    0.01 sec
+      Start 26: TabulatedLiquiditySurface.RejectsInvalidShapeAndAxes
+25/43 Test #25: TabulatedLiquiditySurface.ClampsCoordinatesAndSanitizesNonFiniteInput ...   Passed    0.01 sec
+      Start 27: AnalyticLiquiditySurface.ZeroBaselineIsExactlyZero
+26/43 Test #26: TabulatedLiquiditySurface.RejectsInvalidShapeAndAxes ....................   Passed    0.01 sec
+      Start 28: AnalyticLiquiditySurface.RejectsNonFiniteDomain
+27/43 Test #28: AnalyticLiquiditySurface.RejectsNonFiniteDomain .........................   Passed    0.01 sec
+      Start 29: LocalVolatilityTable.ZeroDensityRecoversUnitMultiplier
+28/43 Test #27: AnalyticLiquiditySurface.ZeroBaselineIsExactlyZero ......................   Passed    0.01 sec
+      Start 30: LocalVolatilityTable.IntegratesConstantDensityAtInteriorNode
+29/43 Test #29: LocalVolatilityTable.ZeroDensityRecoversUnitMultiplier ..................   Passed    0.00 sec
+      Start 31: LocalVolatilityTable.AppliesConfiguredClamp
+30/43 Test #30: LocalVolatilityTable.IntegratesConstantDensityAtInteriorNode ............   Passed    0.00 sec
+      Start 32: ScenarioMatrix.OffStrikeSpotInterpolationRecoversBlackScholes
+31/43 Test #31: LocalVolatilityTable.AppliesConfiguredClamp .............................   Passed    0.01 sec
+      Start 33: ScenarioMatrix.RepresentativeKlsvRegimesRemainFinite
+32/43 Test #33: ScenarioMatrix.RepresentativeKlsvRegimesRemainFinite ....................   Passed    0.02 sec
+      Start 34: ScenarioMatrix.PrepareCanReplaceTheLiquiditySurface
+33/43 Test #34: ScenarioMatrix.PrepareCanReplaceTheLiquiditySurface .....................   Passed    0.02 sec
+      Start 35: ScenarioMatrix.TabulatedLiquiditySurfaceDrivesThePde
+34/43 Test #35: ScenarioMatrix.TabulatedLiquiditySurfaceDrivesThePde ....................   Passed    0.01 sec
+      Start 36: ScenarioMatrix.ZeroInitialVarianceUsesTheDegenerateBoundary
+35/43 Test #36: ScenarioMatrix.ZeroInitialVarianceUsesTheDegenerateBoundary .............   Passed    0.01 sec
+      Start 37: CraigSneydSolver.RequiresPreparation
+36/43 Test #37: CraigSneydSolver.RequiresPreparation ....................................   Passed    0.01 sec
+      Start 38: CraigSneydSolver.RunsRannacherThenCraigSneyd
+37/43 Test #38: CraigSneydSolver.RunsRannacherThenCraigSneyd ............................   Passed    0.01 sec
+      Start 39: CraigSneydSolver.RecoversBlackScholesAtAdrResolution
+38/43 Test #32: ScenarioMatrix.OffStrikeSpotInterpolationRecoversBlackScholes ...........   Passed    0.12 sec
+      Start 40: CraigSneydSolver.RepeatedSolveIsDeterministicAndAllocationFree
+39/43 Test #40: CraigSneydSolver.RepeatedSolveIsDeterministicAndAllocationFree ..........   Passed    0.01 sec
+      Start 41: ThomasSolver.RecoversManufacturedSolution
+40/43 Test #41: ThomasSolver.RecoversManufacturedSolution ...............................   Passed    0.00 sec
+      Start 42: ThomasSolver.RejectsSingularFirstPivot
+41/43 Test #42: ThomasSolver.RejectsSingularFirstPivot ..................................   Passed    0.00 sec
+      Start 43: ThomasSolver.RejectsMismatchedStorage
+42/43 Test #43: ThomasSolver.RejectsMismatchedStorage ...................................   Passed    0.01 sec
+43/43 Test #39: CraigSneydSolver.RecoversBlackScholesAtAdrResolution ....................   Passed    0.16 sec
+
+100% tests passed out of 43
+
+Total Test time (real) =   0.48 sec

@@ -1,0 +1,19 @@
+{
+  "replaced_legacy_documents": [
+    "README.md",
+    "ROADMAP.md",
+    "docs/MARKET_REPLAY.md",
+    "docs/ARCHITECTURE.md",
+    "docs/INTEGRATION.md",
+    "docs/ROBUST_APPROXIMATION.md",
+    "docs/VALIDATION.md",
+    "docs/PERFORMANCE.md",
+    "docs/COMPLIANCE.md",
+    "docs/BUILD.md"
+  ],
+  "replacement": [
+    "README.md",
+    "docs/TECHNICAL_NOTES.md"
+  ],
+  "policy": "English scientific documentation rewritten for the standalone presentation; no claim of verbatim translation."
+}

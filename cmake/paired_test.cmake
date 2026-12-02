@@ -1,0 +1,6 @@
+string(RANDOM LENGTH 16 ALPHABET 0123456789abcdef suffix)
+execute_process(COMMAND "${APP}" "${MODE}" "${OUTPUT_ROOT}/${suffix}" quick RESULT_VARIABLE code OUTPUT_VARIABLE out ERROR_VARIABLE error)
+if(NOT code EQUAL 0)
+  message(FATAL_ERROR "Paired audit failed: ${error}")
+endif()
+message("${out}")

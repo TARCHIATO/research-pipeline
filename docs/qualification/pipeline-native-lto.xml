@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="68"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname=""
+	time="0"
+	timestamp="2026-12-01T10:13:07"
+	>
+	<testcase name="rp_cost_policy_oracle" classname="rp_cost_policy_oracle" time="0.146407" status="run">
+		<properties/>
+		<system-out>oracle: 103614 checks passed
+</system-out>
+	</testcase>
+	<testcase name="rp_cost_policy_costs" classname="rp_cost_policy_costs" time="0.00228842" status="run">
+		<properties/>
+		<system-out>costs: 11 checks passed
+</system-out>
+	</testcase>
+	<testcase name="rp_cost_policy_guards" classname="rp_cost_policy_guards" time="0.00143683" status="run">
+		<properties/>
+		<system-out>guards: 10 checks passed
+</system-out>
+	</testcase>
+	<testcase name="rp_cost_policy_commitments" classname="rp_cost_policy_commitments" time="0.00145058" status="run">
+		<properties/>
+		<system-out>commitments: 9030 checks passed
+</system-out>
+	</testcase>
+	<testcase name="rp_cost_policy_lifecycle" classname="rp_cost_policy_lifecycle" time="0.00189217" status="run">
+		<properties/>
+		<system-out>lifecycle: 14 checks passed
+</system-out>
+	</testcase>
+	<testcase name="rp_forecast_native_contract" classname="rp_forecast_native_contract" time="0.133518" status="run">
+		<properties/>
+		<system-out>13 checks passed
+</system-out>
+	</testcase>
+	<testcase name="rp_forecast_native_codec" classname="rp_forecast_native_codec" time="0.00564358" status="run">
+		<properties/>
+		<system-out>1555 checks passed
+</system-out>
+	</testcase>
+	<testcase name="rp_forecast_native_features" classname="rp_forecast_native_features" time="0.0341407" status="run">
+		<properties/>
+		<system-out>6 checks passed
+</system-out>
+	</testcase>
+	<testcase name="rp_forecast_native_flow" classname="rp_forecast_native_flow" time="0.0240524" status="run">
+		<properties/>
+		<system-out>11 checks passed
+</system-out>
+	</testcase>
+	<testcase name="rp_forecast_native_causality" classname="rp_forecast_native_causality" time="0.00200092" status="run">
+		<properties/>
+		<system-out>6 checks passed
+</system-out>
+	</testcase>
+	<testcase name="rp_native_calibration_epoch" classname="rp_native_calibration_epoch" time="0.118075" status="run">
+		<properties/>
+		<system-out>epoch passed
+</system-out>
+	</testcase>
+	<testcase name="rp_native_calibration_gap" classname="rp_native_calibration_gap" time="0.00149358" status="run">
+		<properties/>
+		<system-out>gap passed
+</system-out>
+	</testcase>
+	<testcase name="rp_native_calibration_duplicate" classname="rp_native_calibration_duplicate" time="0.00134854" status="run">
+		<properties/>
+		<system-out>duplicate passed
+</system-out>
+	</testcase>
+	<testcase name="rp_native_calibration_clock" classname="rp_native_calibration_clock" time="0.00145958" status="run">
+		<properties/>
+		<system-out>clock passed
+</system-out>
+	</testcase>
+	<testcase name="rp_native_calibration_partial" classname="rp_native_calibration_partial" time="0.00137283" status="run">
+		<properties/>
+		<system-out>partial passed
+</system-out>
+	</testcase>
+	<testcase name="rp_native_calibration_missing" classname="rp_native_calibration_missing" time="0.00200529" status="run">
+		<properties/>
+		<system-out>missing passed
+</system-out>
+	</testcase>
+	<testcase name="rp_native_calibration_perfect" classname="rp_native_calibration_perfect" time="0.00205825" status="run">
+		<properties/>
+		<system-out>perfect passed
+</system-out>
+	</testcase>
+	<testcase name="rp_native_calibration_alternating" classname="rp_native_calibration_alternating" time="0.00207612" status="run">
+		<properties/>
+		<system-out>alternating passed
+</system-out>
+	</testcase>
+	<testcase name="rp_native_calibration_zero" classname="rp_native_calibration_zero" time="0.00203458" status="run">
+		<properties/>
+		<system-out>zero passed
+</system-out>
+	</testcase>
+	<testcase name="rp_native_calibration_nan" classname="rp_native_calibration_nan" time="0.00177987" status="run">
+		<properties/>
+		<system-out>nan passed
+</system-out>
+	</testcase>
+	<testcase name="rp_native_calibration_variance" classname="rp_native_calibration_variance" time="0.00178017" status="run">
+		<properties/>
+		<system-out>variance passed
+</system-out>
+	</testcase>
+	<testcase name="rp_native_calibration_quantiles" classname="rp_native_calibration_quantiles" time="0.00178758" status="run">
+		<properties/>
+		<system-out>quantiles passed
+</system-out>
+	</testcase>
+	<testcase name="rp_decision_explanation_cost" classname="rp_decision_explanation_cost" time="0.120207" status="run">
+		<properties/>
+		<system-out>cost passed
+</system-out>
+	</testcase>
+	<testcase name="rp_decision_explanation_risk" classname="rp_decision_explanation_risk" time="0.0015485" status="run">
+		<properties/>
+		<system-out>risk passed
+</system-out>
+	</testcase>
+	<testcase name="rp_decision_explanation_ambiguity" classname="rp_decision_explanation_ambiguity" time="0.00140254" status="run">
+		<properties/>
+		<system-out>ambiguity passed
+</system-out>
+	</testcase>
+	<testcase name="rp_decision_explanation_trade" classname="rp_decision_explanation_trade" time="0.001438" status="run">
+		<properties/>
+		<system-out>trade passed
+</system-out>
+	</testcase>
+	<testcase name="rp_decision_explanation_permission" classname="rp_decision_explanation_permission" time="0.00126717" status="run">
+		<properties/>
+		<system-out>permission passed
+</system-out>
+	</testcase>
+	<testcase name="rp_decision_explanation_pending" classname="rp_decision_explanation_pending" time="0.00124321" status="run">
+		<properties/>
+		<system-out>pending passed
+</system-out>
+	</testcase>
+	<testcase name="rp_decision_explanation_reached" classname="rp_decision_explanation_reached" time="0.00131933" status="run">
+		<properties/>
+		<system-out>reached passed
+</system-out>
+	</testcase>
+	<testcase name="rp_decision_explanation_nonflat" classname="rp_decision_explanation_nonflat" time="0.00124413" status="run">
+		<properties/>
+		<system-out>nonflat passed
+</system-out>
+	</testcase>
+	<testcase name="rp_decision_explanation_tie" classname="rp_decision_explanation_tie" time="0.00128096" status="run">
+		<properties/>
+		<system-out>tie passed
+</system-out>
+	</testcase>
+	<testcase name="rp_decision_explanation_unavailable" classname="rp_decision_explanation_unavailable" time="0.00138737" status="run">
+		<properties/>
+		<system-out>unavailable passed
+</system-out>
+	</testcase>
+	<testcase name="rp_decision_explanation_future" classname="rp_decision_explanation_future" time="0.00127125" status="run">
+		<properties/>
+		<system-out>future passed
+</system-out>
+	</testcase>
+	<testcase name="rp_decision_explanation_grid" classname="rp_decision_explanation_grid" time="0.00133967" status="run">
+		<properties/>
+		<system-out>grid passed
+</system-out>
+	</testcase>
+	<testcase name="rp_decision_explanation_numeric" classname="rp_decision_explanation_numeric" time="0.00128137" status="run">
+		<properties/>
+		<system-out>numeric passed
+</system-out>
+	</testcase>
+	<testcase name="rp_decision_explanation_mismatch" classname="rp_decision_explanation_mismatch" time="0.00125275" status="run">
+		<properties/>
+		<system-out>mismatch passed
+</system-out>
+	</testcase>
+	<testcase name="rp_decision_explanation_asymmetric" classname="rp_decision_explanation_asymmetric" time="0.00125933" status="run">
+		<properties/>
+		<system-out>asymmetric passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_forecast_analytic" classname="rp_odd_forecast_analytic" time="0.120342" status="run">
+		<properties/>
+		<system-out>analytic passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_forecast_symmetry" classname="rp_odd_forecast_symmetry" time="0.00159713" status="run">
+		<properties/>
+		<system-out>symmetry passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_forecast_counts" classname="rp_odd_forecast_counts" time="0.00148867" status="run">
+		<properties/>
+		<system-out>counts passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_forecast_residuals" classname="rp_odd_forecast_residuals" time="0.00152492" status="run">
+		<properties/>
+		<system-out>residuals passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_forecast_constant" classname="rp_odd_forecast_constant" time="0.00138717" status="run">
+		<properties/>
+		<system-out>constant passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_forecast_collinear" classname="rp_odd_forecast_collinear" time="0.00140796" status="run">
+		<properties/>
+		<system-out>collinear passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_forecast_causal" classname="rp_odd_forecast_causal" time="0.00141775" status="run">
+		<properties/>
+		<system-out>causal passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_forecast_future" classname="rp_odd_forecast_future" time="0.001292" status="run">
+		<properties/>
+		<system-out>future passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_forecast_incompatible" classname="rp_odd_forecast_incompatible" time="0.0013095" status="run">
+		<properties/>
+		<system-out>incompatible passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_forecast_missing" classname="rp_odd_forecast_missing" time="0.00123746" status="run">
+		<properties/>
+		<system-out>missing passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_forecast_numeric" classname="rp_odd_forecast_numeric" time="0.00145363" status="run">
+		<properties/>
+		<system-out>numeric passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_forecast_codec" classname="rp_odd_forecast_codec" time="0.00360896" status="run">
+		<properties/>
+		<system-out>codec passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_forecast_guards" classname="rp_odd_forecast_guards" time="0.00153513" status="run">
+		<properties/>
+		<system-out>guards passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_forecast_cancellation" classname="rp_odd_forecast_cancellation" time="0.00198263" status="run">
+		<properties/>
+		<system-out>cancellation passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_native_hashes" classname="rp_odd_native_hashes" time="0.123751" status="run">
+		<properties/>
+		<system-out>hashes passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_native_plain" classname="rp_odd_native_plain" time="0.00183492" status="run">
+		<properties/>
+		<system-out>plain passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_native_asymmetry" classname="rp_odd_native_asymmetry" time="0.00154137" status="run">
+		<properties/>
+		<system-out>asymmetry passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_native_version" classname="rp_odd_native_version" time="0.00154779" status="run">
+		<properties/>
+		<system-out>version passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_native_controls" classname="rp_odd_native_controls" time="0.00158987" status="run">
+		<properties/>
+		<system-out>controls passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_native_epoch" classname="rp_odd_native_epoch" time="0.00159004" status="run">
+		<properties/>
+		<system-out>epoch passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_native_future" classname="rp_odd_native_future" time="0.00147396" status="run">
+		<properties/>
+		<system-out>future passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_native_tick" classname="rp_odd_native_tick" time="0.00150471" status="run">
+		<properties/>
+		<system-out>tick passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_native_latency" classname="rp_odd_native_latency" time="0.00157237" status="run">
+		<properties/>
+		<system-out>latency passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_native_horizon" classname="rp_odd_native_horizon" time="0.00146013" status="run">
+		<properties/>
+		<system-out>horizon passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_native_fee" classname="rp_odd_native_fee" time="0.00159321" status="run">
+		<properties/>
+		<system-out>fee passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_native_instrument" classname="rp_odd_native_instrument" time="0.00142771" status="run">
+		<properties/>
+		<system-out>instrument passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_native_publisher" classname="rp_odd_native_publisher" time="0.00144075" status="run">
+		<properties/>
+		<system-out>publisher passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_native_support" classname="rp_odd_native_support" time="0.00152446" status="run">
+		<properties/>
+		<system-out>support passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_native_barrier" classname="rp_odd_native_barrier" time="0.00140417" status="run">
+		<properties/>
+		<system-out>barrier passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_native_padding" classname="rp_odd_native_padding" time="0.00146813" status="run">
+		<properties/>
+		<system-out>padding passed
+</system-out>
+	</testcase>
+	<testcase name="rp_odd_native_roundtrip" classname="rp_odd_native_roundtrip" time="0.00158104" status="run">
+		<properties/>
+		<system-out>roundtrip passed
+</system-out>
+	</testcase>
+</testsuite>

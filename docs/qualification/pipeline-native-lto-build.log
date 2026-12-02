@@ -1,0 +1,296 @@
+[  0%] Building CXX object legacy/m3/CMakeFiles/macro_scale_bridge.dir/src/FilteredMartingaleEngine.cpp.o
+[  5%] Building CXX object CMakeFiles/rp_risk_execution_object.dir/src/risk_execution.cpp.o
+[  5%] Linking CXX static library libmacro_scale_bridge.a
+[  5%] Built target macro_scale_bridge
+[  5%] Building CXX object CMakeFiles/rp_risk_budget_object.dir/src/risk_budget.cpp.o
+[  5%] Built target rp_risk_execution_object
+[  5%] Building CXX object CMakeFiles/rp_risk_estimator_object.dir/src/risk_estimator.cpp.o
+[  5%] Built target rp_risk_budget_object
+[  5%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/io/MappedFile.cpp.o
+[  5%] Built target rp_risk_estimator_object
+[  5%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/contract/CanonicalRecord.cpp.o
+[  5%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/ipc/ControlBlock.cpp.o
+[  5%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/io/PcapReader.cpp.o
+[  5%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/ipc/SharedMemoryRegion.cpp.o
+[  5%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/sequencing/SequenceAnalyzer.cpp.o
+[ 11%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/snapshot/SnapshotBuffer.cpp.o
+[ 11%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/net/SoupTcpRecoveryClient.cpp.o
+[ 11%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/sph/DensityEngine.cpp.o
+[ 11%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/pde/OperatorSplitSolver.cpp.o
+[ 11%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/pde/PdeForcingModel.cpp.o
+[ 11%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/adapters/nasdaq/NasdaqItch50Adapter.cpp.o
+[ 11%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/pde/PdeAcceptanceGate.cpp.o
+[ 11%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/pde/BoundedPdeStepper.cpp.o
+[ 11%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/adapters/legacy/LegacySyntheticItchAdapter.cpp.o
+[ 11%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/features/FeatureEngine.cpp.o
+[ 11%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/IngestionPipeline.cpp.o
+[ 11%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/features/DecayedOfi.cpp.o
+[ 11%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/features/MultiHorizonOfi.cpp.o
+[ 11%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/features/OfiDeploymentGate.cpp.o
+[ 16%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/features/MultiHorizonPressure.cpp.o
+[ 16%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/features/PressureDeploymentGate.cpp.o
+[ 16%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/DeterministicSignal.cpp.o
+[ 16%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/ChannelRebuildOwner.cpp.o
+[ 16%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/PressureSignal.cpp.o
+[ 16%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/SignalDeploymentGate.cpp.o
+[ 16%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/SignalPublication.cpp.o
+[ 16%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/CompleteFeedRebuildRunner.cpp.o
+[ 16%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/SignalEpochGate.cpp.o
+[ 16%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/SignalOutputConsumer.cpp.o
+[ 16%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/SnapshotRecordCodec.cpp.o
+[ 16%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/SignalWireCodec.cpp.o
+[ 16%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineArchive.cpp.o
+[ 16%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineArchiveAudit.cpp.o
+[ 22%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/SnapshotEventCodec.cpp.o
+[ 27%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineArchiveRecord.cpp.o
+[ 27%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/JournalEventCodec.cpp.o
+[ 27%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineReplayAuthorization.cpp.o
+[ 27%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineReplayCandidate.cpp.o
+[ 27%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/JournalBatchCodec.cpp.o
+[ 27%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineOfflineReplay.cpp.o
+[ 27%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/JournalFile.cpp.o
+[ 27%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineOfflineReplayCommand.cpp.o
+[ 27%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineOfflineReplaySession.cpp.o
+[ 27%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/JournalSegmentCatalog.cpp.o
+[ 27%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineOfflineReplaySupervisor.cpp.o
+[ 27%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineOfflineTranscriptCodec.cpp.o
+[ 27%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/SegmentCatalogAuthority.cpp.o
+[ 27%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/SignalTransportSession.cpp.o
+[ 27%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/SegmentedJournal.cpp.o
+[ 27%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/SignalSessionWireCodec.cpp.o
+[ 27%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/SegmentedRestartAuthority.cpp.o
+[ 27%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/sph/VectorizedDensityEngine.cpp.o
+[ 33%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/sph/WendlandC2Kernel.cpp.o
+[ 33%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/performance/HostClock.cpp.o
+[ 33%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/PosixSignalQuarantineOfflineReplayBridge.cpp.o
+[ 33%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/SegmentedRuntimeHandoff.cpp.o
+[ 33%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/PosixSignalQuarantineOfflineTranscriptArchive.cpp.o
+[ 33%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/PosixSignalQuarantineOfflineTranscriptVerifier.cpp.o
+[ 33%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/SegmentedEventCommitter.cpp.o
+[ 33%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/PosixSignalQuarantineArchive.cpp.o
+[ 33%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/PosixSignalQuarantineArchiveScanner.cpp.o
+[ 33%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/UnixDatagramSignalEndpoint.cpp.o
+[ 33%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/SegmentedArtifactCleanup.cpp.o
+[ 33%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/UnixDatagramSignalReceiver.cpp.o
+[ 33%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/UnixDatagramSignalSessionBinding.cpp.o
+[ 33%] Building CXX object legacy/m2/CMakeFiles/kinetic_contract.dir/src/signal/UnixDatagramSignalSessionCoordinator.cpp.o
+[ 38%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/SegmentedCatalogCompaction.cpp.o
+[ 44%] Linking CXX static library libkinetic_contract.a
+[ 44%] Built target kinetic_contract
+[ 44%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/SegmentedReclamationExecutor.cpp.o
+[ 44%] Building CXX object CMakeFiles/research_pipeline.dir/src/outbox.cpp.o
+[ 44%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/SegmentedReclamationPlan.cpp.o
+[ 44%] Building CXX object CMakeFiles/research_pipeline.dir/src/service.cpp.o
+[ 44%] Building CXX object CMakeFiles/research_pipeline.dir/src/clocks.cpp.o
+[ 44%] Building CXX object CMakeFiles/research_pipeline.dir/src/wakeup.cpp.o
+[ 44%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/PersistenceManifest.cpp.o
+[ 44%] Building CXX object CMakeFiles/research_pipeline.dir/src/units.cpp.o
+[ 44%] Building CXX object CMakeFiles/research_pipeline.dir/src/strategy.cpp.o
+[ 44%] Building CXX object CMakeFiles/research_pipeline.dir/src/target_policy.cpp.o
+[ 44%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/NormalizedEventCommitter.cpp.o
+[ 44%] Building CXX object CMakeFiles/research_pipeline.dir/src/cost_policy.cpp.o
+[ 44%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationExport.cpp.o
+[ 50%] Building CXX object CMakeFiles/research_pipeline.dir/src/parent_cost.cpp.o
+[ 50%] Building CXX object CMakeFiles/research_pipeline.dir/src/simulation.cpp.o
+[ 50%] Building CXX object CMakeFiles/research_pipeline.dir/src/events.cpp.o
+[ 50%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationProtocol.cpp.o
+[ 50%] Building CXX object CMakeFiles/research_pipeline.dir/src/session.cpp.o
+[ 50%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationConsumer.cpp.o
+[ 50%] Building CXX object CMakeFiles/research_pipeline.dir/src/journal.cpp.o
+[ 50%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationDelivery.cpp.o
+[ 50%] Building CXX object CMakeFiles/research_pipeline.dir/src/accounting.cpp.o
+[ 50%] Building CXX object CMakeFiles/research_pipeline.dir/src/capital.cpp.o
+[ 50%] Building CXX object CMakeFiles/research_pipeline.dir/src/dimensional.cpp.o
+[ 50%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/BoundedInterpretationDeliveryQueue.cpp.o
+[ 50%] Building CXX object CMakeFiles/research_pipeline.dir/src/variance_window.cpp.o
+[ 50%] Building CXX object CMakeFiles/research_pipeline.dir/src/risk_runtime.cpp.o
+[ 50%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/StreamingInterpretationDeliveryQueue.cpp.o
+[ 55%] Building CXX object CMakeFiles/research_pipeline.dir/src/risk_session.cpp.o
+[ 55%] Building CXX object CMakeFiles/research_pipeline.dir/src/risk_liquidation.cpp.o
+[ 55%] Building CXX object CMakeFiles/research_pipeline.dir/src/liquidation_schedule.cpp.o
+[ 61%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationDeliveryCodec.cpp.o
+[ 61%] Building CXX object CMakeFiles/research_pipeline.dir/src/session_liquidation.cpp.o
+[ 61%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationDeliveryFile.cpp.o
+[ 61%] Building CXX object CMakeFiles/research_pipeline.dir/src/risk_state.cpp.o
+[ 61%] Building CXX object CMakeFiles/research_pipeline.dir/src/risk_producer.cpp.o
+[ 61%] Building CXX object CMakeFiles/research_pipeline.dir/src/risk_diagnostics.cpp.o
+[ 61%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/SegmentedInterpretationDelivery.cpp.o
+[ 61%] Building CXX object CMakeFiles/research_pipeline.dir/src/risk_consumer.cpp.o
+[ 61%] Building CXX object CMakeFiles/research_pipeline.dir/src/informed_hjb.cpp.o
+[ 61%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationDeliverySegmentCatalog.cpp.o
+[ 61%] Building CXX object CMakeFiles/research_pipeline.dir/src/hjb_oracle.cpp.o
+[ 61%] Building CXX object CMakeFiles/research_pipeline.dir/src/hjb_candidate.cpp.o
+[ 61%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationDeliveryCatalogChain.cpp.o
+[ 66%] Building CXX object CMakeFiles/research_pipeline.dir/src/hjb_domain.cpp.o
+[ 66%] Building CXX object CMakeFiles/research_pipeline.dir/src/hjb_comparison.cpp.o
+[ 66%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationDeliveryCatalogChainVerifier.cpp.o
+[ 66%] Building CXX object CMakeFiles/research_pipeline.dir/src/hjb_reference.cpp.o
+[ 66%] Linking CXX static library libresearch_pipeline.a
+[ 66%] Built target research_pipeline
+[ 66%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationDeliveryCatalogChainFileVerifier.cpp.o
+[ 66%] Building CXX object CMakeFiles/research_data.dir/src/native_features.cpp.o
+[ 66%] Building CXX object CMakeFiles/research_data.dir/src/features.cpp.o
+[ 66%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationDeliveryCatalogChainFile.cpp.o
+[ 66%] Building CXX object CMakeFiles/research_data.dir/src/dataset.cpp.o
+[ 66%] Linking CXX static library libresearch_data.a
+[ 66%] Built target research_data
+[ 66%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationDeliveryCatalogChainAuthority.cpp.o
+[ 66%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationDeliveryCatalogChainBootstrap.cpp.o
+[ 66%] Building CXX object CMakeFiles/research_forecast.dir/src/forecast_publisher.cpp.o
+[ 72%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationDeliveryCatalogChainRecovery.cpp.o
+[ 72%] Building CXX object CMakeFiles/research_forecast.dir/src/forecast_model.cpp.o
+[ 72%] Building CXX object CMakeFiles/research_forecast.dir/src/sha256.cpp.o
+[ 72%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationDeliveryCatalogChainRotation.cpp.o
+[ 72%] Building CXX object CMakeFiles/research_forecast.dir/src/forecast_study.cpp.o
+[ 72%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationDeliveryCatalogChainRotationTransaction.cpp.o
+[ 72%] Linking CXX static library libresearch_forecast.a
+[ 72%] Built target research_forecast
+[ 72%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationDeliveryCatalogEpochTransition.cpp.o
+[ 72%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationDeliveryCatalogEpochTransaction.cpp.o
+[ 72%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationDeliverySegmentAuthority.cpp.o
+[ 72%] Building CXX object CMakeFiles/research_odd_forecast.dir/src/odd_forecast.cpp.o
+[ 72%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationDeliverySegmentBootstrap.cpp.o
+[ 77%] Linking CXX static library libresearch_odd_forecast.a
+[ 77%] Built target research_odd_forecast
+[ 77%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationDeliverySegmentRecovery.cpp.o
+[ 77%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationDeliverySegmentRotation.cpp.o
+[ 77%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationDeliveryRotationPolicy.cpp.o
+[ 77%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/AsyncInterpretationDeliveryFileSink.cpp.o
+[ 83%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationStreamDecoder.cpp.o
+[ 83%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationPublicationBridge.cpp.o
+[ 83%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationReplayHistory.cpp.o
+[ 83%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationReplayValidator.cpp.o
+[ 83%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationRecoveryStateMachine.cpp.o
+[ 83%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/InterpretationReconnectPolicy.cpp.o
+[ 83%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/net/UnixInterpretationTransport.cpp.o
+[ 83%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/net/UnixInterpretationControlTransport.cpp.o
+[ 83%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/net/UnixInterpretationReplayTransport.cpp.o
+[ 83%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/net/UnixInterpretationRecoveryClient.cpp.o
+[ 83%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/net/UnixInterpretationClientSupervisor.cpp.o
+[ 88%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/PortableRuntimePersistence.cpp.o
+[ 88%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/TransactionalRestart.cpp.o
+[ 88%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/CompleteSnapshot.cpp.o
+[ 88%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/UdpMulticastPublisher.cpp.o
+[ 88%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/MmapAppendWriter.cpp.o
+[ 88%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/MmapEventReader.cpp.o
+[ 88%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/BookPublisher.cpp.o
+[ 88%] Building CXX object legacy/m1/CMakeFiles/lob_engine_core.dir/src/core/BookSnapshot.cpp.o
+[ 88%] Linking CXX static library liblob_engine_core.a
+[ 88%] Built target lob_engine_core
+[ 88%] Building CXX object CMakeFiles/native_recording.dir/src/native_protocol.cpp.o
+[ 88%] Building CXX object CMakeFiles/native_recording.dir/src/native_protocol_profile.cpp.o
+[ 88%] Building CXX object CMakeFiles/native_recording.dir/src/native_protocol_store.cpp.o
+[ 88%] Building CXX object CMakeFiles/native_recording.dir/src/native_dataset.cpp.o
+[ 88%] Building CXX object CMakeFiles/native_recording.dir/src/forecast_native.cpp.o
+[ 88%] Building CXX object CMakeFiles/native_recording.dir/src/unit_transform.cpp.o
+[ 88%] Building CXX object CMakeFiles/native_recording.dir/src/source_codec.cpp.o
+[ 88%] Building CXX object CMakeFiles/native_recording.dir/src/source_journal.cpp.o
+[ 88%] Linking CXX static library libnative_recording.a
+[ 88%] Built target native_recording
+[ 88%] Building CXX object CMakeFiles/research_native_scenario.dir/src/native_scenario_source.cpp.o
+[ 88%] Building CXX object CMakeFiles/research_native_scenario.dir/src/native_scenario.cpp.o
+[ 88%] Linking CXX static library libresearch_native_scenario.a
+[ 88%] Built target research_native_scenario
+[ 88%] Building CXX object CMakeFiles/research_native_venue.dir/src/native_venue.cpp.o
+[ 88%] Linking CXX static library libresearch_native_venue.a
+[ 88%] Built target research_native_venue
+[ 88%] Building CXX object CMakeFiles/research_native_risk.dir/src/native_risk.cpp.o
+[ 94%] Linking CXX static library libresearch_native_risk.a
+[ 94%] Built target research_native_risk
+[ 94%] Building CXX object CMakeFiles/research_native_actor.dir/src/native_actor_model.cpp.o
+[ 94%] Building CXX object CMakeFiles/research_native_actor.dir/src/native_actor.cpp.o
+[ 94%] Building CXX object CMakeFiles/research_native_actor.dir/src/native_financing.cpp.o
+[ 94%] Linking CXX static library libresearch_native_actor.a
+[ 94%] Built target research_native_actor
+[ 94%] Building CXX object CMakeFiles/research_odd_native.dir/src/odd_native.cpp.o
+[ 94%] Linking CXX static library libresearch_odd_native.a
+[ 94%] Built target research_odd_native
+[ 94%] Building CXX object CMakeFiles/odd_native_tests.dir/tests/test_odd_native.cpp.o
+[100%] Linking CXX executable odd_native_tests
+[100%] Built target odd_native_tests
+[  0%] Built target rp_risk_budget_object
+[ 20%] Built target rp_risk_execution_object
+[ 20%] Built target rp_risk_estimator_object
+[ 80%] Built target research_pipeline
+[ 80%] Built target research_data
+[ 80%] Built target research_forecast
+[100%] Built target research_odd_forecast
+[100%] Building CXX object CMakeFiles/odd_forecast_tests.dir/tests/test_odd_forecast.cpp.o
+[100%] Linking CXX executable odd_forecast_tests
+[100%] Built target odd_forecast_tests
+[  5%] Built target rp_risk_execution_object
+[  5%] Built target macro_scale_bridge
+[  5%] Built target rp_risk_budget_object
+[  5%] Built target rp_risk_estimator_object
+[ 33%] Built target kinetic_contract
+[ 50%] Built target research_pipeline
+[ 50%] Built target research_data
+[ 50%] Built target research_forecast
+[ 83%] Built target lob_engine_core
+[ 83%] Built target native_recording
+[ 83%] Built target research_native_scenario
+[ 83%] Built target research_native_venue
+[ 88%] Built target research_native_risk
+[ 88%] Built target research_native_actor
+[ 88%] Building CXX object CMakeFiles/research_native_evaluator.dir/src/native_evaluator.cpp.o
+[ 88%] Linking CXX static library libresearch_native_evaluator.a
+[ 88%] Built target research_native_evaluator
+[ 94%] Building CXX object CMakeFiles/research_native_actor_journal.dir/src/native_actor_journal.cpp.o
+[ 94%] Linking CXX static library libresearch_native_actor_journal.a
+[ 94%] Built target research_native_actor_journal
+[ 94%] Building CXX object CMakeFiles/research_native_family.dir/src/native_family.cpp.o
+[ 94%] Linking CXX static library libresearch_native_family.a
+[ 94%] Built target research_native_family
+[ 94%] Building CXX object CMakeFiles/research_native_calibration.dir/src/native_calibration.cpp.o
+[ 94%] Linking CXX static library libresearch_native_calibration.a
+[ 94%] Built target research_native_calibration
+[ 94%] Building CXX object CMakeFiles/native_calibration_tests.dir/tests/test_native_calibration.cpp.o
+[100%] Linking CXX executable native_calibration_tests
+[100%] Built target native_calibration_tests
+[  0%] Built target macro_scale_bridge
+[  6%] Built target rp_risk_execution_object
+[  6%] Built target rp_risk_budget_object
+[  6%] Built target rp_risk_estimator_object
+[ 37%] Built target kinetic_contract
+[ 75%] Built target lob_engine_core
+[ 93%] Built target research_pipeline
+[ 93%] Built target research_data
+[ 93%] Built target research_forecast
+[ 93%] Built target native_recording
+[ 93%] Built target research_native_scenario
+[ 93%] Built target research_native_venue
+[100%] Built target research_native_risk
+[100%] Built target research_native_actor
+[100%] Building CXX object CMakeFiles/research_decision_explanation.dir/src/decision_explanation.cpp.o
+[100%] Linking CXX static library libresearch_decision_explanation.a
+[100%] Built target research_decision_explanation
+[100%] Building CXX object CMakeFiles/decision_explanation_tests.dir/tests/test_decision_explanation.cpp.o
+[100%] Linking CXX executable decision_explanation_tests
+[100%] Built target decision_explanation_tests
+[  0%] Built target rp_risk_budget_object
+[ 25%] Built target rp_risk_execution_object
+[ 25%] Built target rp_risk_estimator_object
+[100%] Built target research_pipeline
+[100%] Building CXX object CMakeFiles/cost_policy_tests.dir/tests/test_cost_policy.cpp.o
+[100%] Linking CXX executable cost_policy_tests
+[100%] Built target cost_policy_tests
+[  0%] Built target macro_scale_bridge
+[  6%] Built target rp_risk_execution_object
+[  6%] Built target rp_risk_estimator_object
+[  6%] Built target rp_risk_budget_object
+[ 37%] Built target kinetic_contract
+[ 75%] Built target lob_engine_core
+[ 93%] Built target research_pipeline
+[ 93%] Built target research_data
+[ 93%] Built target research_forecast
+[ 93%] Built target native_recording
+[100%] Building CXX object CMakeFiles/forecast_native_tests.dir/tests/test_forecast_native.cpp.o
+[100%] Linking CXX executable forecast_native_tests
+[100%] Built target forecast_native_tests
+[  0%] Built target rp_risk_budget_object
+[ 20%] Built target rp_risk_execution_object
+[ 20%] Built target rp_risk_estimator_object
+[ 80%] Built target research_pipeline
+[ 80%] Building CXX object CMakeFiles/pipeline_benchmark.dir/examples/benchmark.cpp.o
+[100%] Linking CXX executable pipeline_benchmark
+[100%] Built target pipeline_benchmark

@@ -1,0 +1,11 @@
+PERFORMANCE BENCHMARK (book path, publication disabled)
+Order size: 48 bytes
+iterations=10000 warmup=1000
+scenario                  samples       mean_ns        p99_ns      p99.9_ns        max_ns     ops_per_sec
+baseline_engine_memory=520093696 bytes (pool + direct order index, no active price levels)
+add_existing_level          10000         353.1        3416.0        9542.0      206709.3         2665986
+cancel_partial              10000          48.9         167.0         250.0         542.0        14741109
+execute_partial             10000          51.1         167.0         250.0        4000.0        14148434
+replace_order               10000          86.1         208.0         250.0         375.0         8884616
+add_new_price_level         10000          75.8         250.0        3125.0       15500.0        10618056
+  memory_after_new_levels=520573696 bytes, active_order_capacity=1048576

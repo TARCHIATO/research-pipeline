@@ -1,0 +1,8 @@
+{
+  "replaced_legacy_documents": [],
+  "replacement": [
+    "README.md",
+    "docs/TECHNICAL_NOTES.md"
+  ],
+  "policy": "English scientific documentation rewritten for the standalone presentation; no claim of verbatim translation."
+}

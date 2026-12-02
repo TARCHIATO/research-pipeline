@@ -1,0 +1,15 @@
+{
+  "source_hash": "1b3d19b1fe264d7aded2ef4463d546fdf63f92f1b3dd5feed7c5d22726ad23cd",
+  "compiler": "AppleClang 17.0.0.17000013",
+  "build_type": "Release",
+  "samples": 100000,
+  "warmup_per_batch": 100,
+  "mean_ns": 518.94106,
+  "p50_ns": 541,
+  "p95_ns": 584,
+  "p99_ns": 667,
+  "max_ns": 18084,
+  "cpp_dynamic_allocations_in_measured_loops": 0,
+  "fills_including_warmup": 77479,
+  "checksum": 5168407737014022580
+}
